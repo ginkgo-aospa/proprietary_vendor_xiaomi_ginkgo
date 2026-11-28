@@ -351,10 +351,7 @@ PRODUCT_PACKAGES += \
     libmmcamera_tintless_algo \
     libmmcamera_tintless_bg_pca_algo \
     libseemore \
-    libsensorslog \
-    libsns_fastRPC_util \
     libsnsapi \
-    libssc \
     libswvdec \
     camera.trinket \
     libSNPE \
@@ -1455,7 +1452,6 @@ PRODUCT_PACKAGES += \
     libremosaic_daemon \
     libsymphony-cpu \
     libsymphonypower \
-    libvideoutils \
     libvidhance \
     libxiaomiAI_sensor \
     miwatermark \
@@ -1464,16 +1460,11 @@ PRODUCT_PACKAGES += \
     libgf_ca \
     libgf_hal \
     libgoodixhwfingerprint \
-    libsensorcal \
     libsn100u_fw \
     libsns_registry_skel \
-    libsnsdiaglog \
-    libssc_default_listener \
     libvendor.goodix.hardware.interfaces.biometrics.fingerprint@2.1 \
     sensors.ssc \
     vendor.qti.hardware.fingerprint@1.0 \
     vendor_lib_rfsa_adsp_misound_karaoke_res_bin \
     vendor_lib_rfsa_adsp_misound_karaokemix_res_bin \
-    vendor_lib_rfsa_adsp_misound_res_bin \
-    cnss-daemon \
-    sensors.qti
+    vendor_lib_rfsa_adsp_misound_res_bin
